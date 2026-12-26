@@ -2,6 +2,8 @@
 
 Graveyard Keeper'ın ve dört ek paketinin (Breaking Dead, Stranger Sins, Game of Crone, Better Save Soul) gayriresmî Türkçe çevirisi. Hobi olarak yapıldı, ücretsiz.
 
+**[⬇ Graveyard Keeper Türkçe yamayı indir](https://github.com/Khejah/graveyard-keeper-turkce/releases/latest)** (Windows, Steam sürümü 1.407)
+
 **Durum: beta (0.1).** Metinlerin tamamı çevrildi ama oyunun her yerinde tek tek denenmedi. Tuhaf duran bir cümle görürsen [bildir](../../issues).
 
 ## Kurulum
